@@ -1,0 +1,25 @@
+/* Mock display switch: forces tablet or desktop sizing regardless of the real device. */
+html[data-force="desktop"] {
+  --control-height: var(--desktop-control-height);
+  --input-height:   var(--desktop-input-height);
+  --button-sm:      var(--desktop-button-sm);
+  --hit-target:     var(--desktop-hit-target);
+  --icon-btn-visual: var(--desktop-icon-btn-visual);
+  --row-height:     var(--desktop-row-height);
+  --table-head:     var(--desktop-table-head);
+  --chip-height:    var(--desktop-chip-height);
+  --page-gutter:    var(--desktop-page-gutter);
+  --fs-body: 13px; --fs-body-sm: 12px; --fs-label: 11px; --fs-chip: 11px; --fs-button: 13px; --fs-section: 14px; --fs-field-label: 11px; --fs-field-value: 13px;
+}
+html[data-force="tablet"] {
+  --control-height: var(--tablet-control-height);
+  --input-height:   var(--tablet-control-height);
+  --button-sm:      var(--tablet-button-sm);
+  --hit-target:     var(--tablet-hit-target);
+  --icon-btn-visual: var(--tablet-icon-btn-visual);
+  --row-height:     var(--tablet-row-height);
+  --table-head:     var(--tablet-table-head);
+  --chip-height:    var(--tablet-chip-height);
+  --page-gutter:    var(--tablet-page-gutter);
+  --fs-body: 14px; --fs-body-sm: 14px; --fs-label: 12px; --fs-chip: 13px; --fs-button: 15px; --fs-section: 14px; --fs-field-label: 12px; --fs-field-value: 14px;
+}
